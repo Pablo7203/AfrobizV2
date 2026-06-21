@@ -1,0 +1,73 @@
+name: afritechbizhub-backend
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DATABASE_DATABASE}
+      POSTGRES_USER: ${DATABASE_USER}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD}
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DATABASE_USER} -d ${DATABASE_DATABASE}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    ports:
+      - "${POSTGRES_HOST_PORT:-5436}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - directus_net
+
+  directus:
+    image: directus/directus:11
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "${DIRECTUS_PORT:-8055}:8055"
+    env_file:
+      - .env
+    environment:
+      KEY: ${KEY}
+      SECRET: ${SECRET}
+      PUBLIC_URL: ${PUBLIC_URL}
+
+      ADMIN_EMAIL: ${ADMIN_EMAIL}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD}
+
+      DB_CLIENT: ${DATABASE_CLIENT}
+      DB_HOST: ${DATABASE_HOST}
+      DB_PORT: ${DATABASE_PORT}
+      DB_DATABASE: ${DATABASE_DATABASE}
+      DB_USER: ${DATABASE_USER}
+      DB_PASSWORD: ${DATABASE_PASSWORD}
+
+      CORS_ENABLED: ${CORS_ENABLED}
+      CORS_ORIGIN: ${CORS_ORIGIN}
+      CORS_METHODS: ${CORS_METHODS}
+      CORS_ALLOWED_HEADERS: ${CORS_ALLOWED_HEADERS}
+      CORS_EXPOSED_HEADERS: ${CORS_EXPOSED_HEADERS}
+      CORS_CREDENTIALS: ${CORS_CREDENTIALS}
+
+      TELEMETRY: ${TELEMETRY}
+      RATE_LIMITER_ENABLED: ${RATE_LIMITER_ENABLED}
+      RATE_LIMITER_STORE: ${RATE_LIMITER_STORE}
+      RATE_LIMITER_POINTS: ${RATE_LIMITER_POINTS}
+      RATE_LIMITER_DURATION: ${RATE_LIMITER_DURATION}
+      MAX_PAYLOAD_SIZE: ${MAX_PAYLOAD_SIZE}
+      WEBSOCKETS_ENABLED: ${WEBSOCKETS_ENABLED}
+    volumes:
+      - ./uploads:/directus/uploads
+      - ./extensions:/directus/extensions
+      - ./snapshots:/directus/snapshots
+    networks:
+      - directus_net
+
+volumes:
+  postgres_data:
+
+networks:
+  directus_net:

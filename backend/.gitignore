@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+uploads/*
+!uploads/.gitkeep
+extensions/*
+!extensions/.gitkeep
+snapshots/*
+!snapshots/.gitkeep
+.audit-backups/

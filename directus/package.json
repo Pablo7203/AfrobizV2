@@ -1,0 +1,13 @@
+{
+  "name": "afritechbizhub-directus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "up": "docker compose up -d",
+    "down": "docker compose down",
+    "logs": "docker compose logs -f directus",
+    "bootstrap": "node scripts/bootstrap.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}

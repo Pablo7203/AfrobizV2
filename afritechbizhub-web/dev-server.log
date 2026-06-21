@@ -1,0 +1,171 @@
+
+> afritechbizhub-web@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+   ▲ Next.js 15.5.18
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 3s
+ ○ Compiling / ...
+ ✓ Compiled / in 1546ms (709 modules)
+ ✓ Compiled in 2.6s (239 modules)
+ GET / 200 in 4625ms
+ GET / 200 in 4637ms
+ ○ Compiling /events ...
+ ✓ Compiled /events in 1313ms (722 modules)
+ GET /events 200 in 2080ms
+ ✓ Compiled /reports in 272ms (729 modules)
+ GET /reports 200 in 780ms
+ ○ Compiling /category/[slug] ...
+ ✓ Compiled /category/[slug] in 537ms (743 modules)
+ GET /category/business 200 in 2299ms
+ GET /category/technology 200 in 347ms
+ GET /category/startups 200 in 360ms
+ GET /category/markets 200 in 418ms
+ GET /category/africa-brief 200 in 402ms
+ GET /category/opinion 200 in 407ms
+ GET /category/politics 200 in 366ms
+ GET /category/money 200 in 379ms
+ GET /category/industries 200 in 376ms
+ GET /category/finance 200 in 365ms
+ GET /category/policy 200 in 369ms
+ ○ Compiling /articles/[slug] ...
+ ✓ Compiled /articles/[slug] in 995ms (759 modules)
+ GET /articles/flutterwave-global-expansion 200 in 3407ms
+ GET / 200 in 1002ms
+ GET /articles/afcfta-trade-report 200 in 310ms
+ GET /articles/africa-needs-operator-discipline 200 in 385ms
+ GET /articles/ai-adoption-african-enterprises 200 in 383ms
+ GET /articles/banks-reprice-sme-credit 200 in 440ms
+ GET /articles/dangote-refinery-fuel-prices 200 in 394ms
+ GET /articles/data-protection-rules-enterprise-tech 200 in 432ms
+ GET /articles/flutterwave-global-expansion 200 in 478ms
+ GET /articles/ghana-digital-economy-report 200 in 376ms
+ GET /articles/kenyan-healthtech-pre-series 200 in 432ms
+ GET /articles/microsoft-ai-cloud-skills 200 in 403ms
+ GET /articles/nigeria-govt-startup-fund 200 in 397ms
+ GET /articles/rwanda-business-ranking 200 in 412ms
+ GET /articles/telecom-giants-rural-4g 200 in 412ms
+ GET /articles/west-africa-election-risk-watch 200 in 401ms
+ GET /category/africa-brief 200 in 363ms
+ GET /category/business 200 in 350ms
+ GET /category/finance 200 in 348ms
+ GET /category/markets 200 in 347ms
+ GET /category/money 200 in 342ms
+ GET /category/opinion 200 in 337ms
+ GET /category/policy 200 in 363ms
+ GET /category/startups 200 in 362ms
+ GET /category/technology 200 in 377ms
+ GET /events 200 in 596ms
+ ○ Compiling /favicon.ico ...
+ ✓ Compiled /favicon.ico in 671ms (531 modules)
+ GET /favicon.ico 200 in 892ms
+ GET /reports 200 in 537ms
+ GET /category/not-a-real-category 404 in 719ms
+ GET /articles/not-a-real-article 404 in 725ms
+ GET /articles/flutterwave-global-expansion 200 in 1338ms
+ GET /category/business 200 in 262ms
+ GET / 200 in 1669ms
+ GET / 200 in 742ms
+ GET /favicon.ico 200 in 13ms
+ ✓ Compiled in 3.2s (259 modules)
+ ✓ Compiled in 521ms (259 modules)
+ GET / 200 in 881ms
+ GET / 200 in 368ms
+ ✓ Compiled in 1377ms (733 modules)
+ GET / 200 in 907ms
+ ✓ Compiled in 271ms (260 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1019ms (1066 modules)
+ GET / 500 in 3388ms
+ GET / 500 in 292ms
+ GET / 500 in 1155ms
+ GET / 500 in 320ms
+ GET / 500 in 1306ms
+ GET / 500 in 302ms
+ GET / 500 in 1208ms
+ GET / 500 in 338ms
+ ✓ Compiled in 386ms (412 modules)
+ ✓ Compiled in 324ms (412 modules)
+ ✓ Compiled in 144ms (412 modules)
+ ✓ Compiled /_error in 353ms (1066 modules)
+ GET / 500 in 4349ms
+ ✓ Compiled /favicon.ico in 159ms (684 modules)
+ GET /favicon.ico 500 in 203ms
+ GET / 500 in 242ms
+ GET / 500 in 70ms
+ GET / 500 in 122ms
+ GET / 500 in 42ms
+ ○ Compiling /articles/[slug] ...
+ ✓ Compiled /articles/[slug] in 561ms (696 modules)
+ ✓ Compiled (717 modules)
+ GET /articles/flutterwave-global-expansion 200 in 813ms
+ GET /events 200 in 818ms
+ ✓ Compiled in 489ms (412 modules)
+ ✓ Compiled in 286ms (412 modules)
+ ✓ Compiled in 214ms (412 modules)
+ ✓ Compiled in 226ms (412 modules)
+ ✓ Compiled in 211ms (412 modules)
+ ✓ Compiled in 191ms (412 modules)
+ ✓ Compiled in 196ms (412 modules)
+ ✓ Compiled in 201ms (412 modules)
+ ✓ Compiled in 240ms (412 modules)
+ ✓ Compiled in 204ms (412 modules)
+   ▲ Next.js 15.5.18
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 4.5s
+ ○ Compiling /events ...
+ ✓ Compiled /events in 7.9s (749 modules)
+ GET /search?q=fintech 200 in 10602ms
+ GET /events 200 in 10748ms
+ GET / 200 in 10907ms
+ ✓ Compiled /_not-found in 491ms (662 modules)
+ GET /banking 404 in 961ms
+ ✓ Compiled /favicon.ico in 311ms (434 modules)
+ GET /favicon.ico 200 in 492ms
+ ✓ Compiled / in 184ms (493 modules)
+ GET / 200 in 1569ms
+ GET / 200 in 946ms
+ ○ Compiling /articles/[slug] ...
+ ✓ Compiled /articles/[slug] in 1406ms (758 modules)
+ ✓ Compiled in 853ms (260 modules)
+ ○ Compiling /category/[slug] ...
+ GET /articles/workflow-test-editor-published-20260614002837 200 in 3513ms
+ ✓ Compiled /category/[slug] in 806ms (750 modules)
+ GET / 200 in 2508ms
+ GET / 200 in 1652ms
+ GET /category/technology 200 in 2339ms
+ GET / 200 in 1053ms
+ GET /articles/workflow-test-draft-hidden-20260614002837 200 in 271ms
+ GET /articles/workflow-test-editor-published-20260614002837 200 in 380ms
+ GET /articles/workflow-test-editor-published-20260614002837 200 in 235ms
+ ✓ Compiled /_not-found in 457ms (769 modules)
+ GET /articles 404 in 1100ms
+ GET / 200 in 704ms
+ ✓ Compiled in 828ms (735 modules)
+ GET / 200 in 595ms
+ ✓ Compiled /articles/[slug] in 455ms (498 modules)
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 3.9s (1105 modules)
+ GET /articles/workflow-test-editor-published-20260614003617 500 in 9331ms
+ ○ Compiling /category/[slug] ...
+ GET / 200 in 9737ms
+ ✓ Compiled /category/[slug] in 644ms (698 modules)
+ GET / 200 in 3820ms
+ GET /category/technology 200 in 2209ms
+ GET / 200 in 2755ms
+ GET / 200 in 2403ms
+ GET / 200 in 1106ms
+ GET / 200 in 892ms
+ GET /articles/workflow-test-draft-hidden-20260614003617 500 in 701ms
+ GET /articles/workflow-test-editor-published-20260614003617 500 in 632ms
+ GET /articles/workflow-test-editor-published-20260614003617 500 in 652ms
+ GET /articles/workflow-test-editor-published-20260614003617 500 in 678ms
+[?25h

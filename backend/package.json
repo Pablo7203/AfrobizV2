@@ -1,0 +1,27 @@
+{
+  "name": "afritechbizhub-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Directus CMS backend for Afritechbizhub.",
+  "scripts": {
+    "dev": "docker compose up",
+    "start": "docker compose up -d",
+    "stop": "docker compose down",
+    "restart": "docker compose restart directus",
+    "logs": "docker compose logs -f directus",
+    "logs:db": "docker compose logs -f postgres",
+    "health": "node scripts/healthcheck.mjs",
+    "schema:apply": "node scripts/create-schema.mjs",
+    "permissions:apply": "node scripts/configure-permissions.mjs",
+    "seed:cms": "node scripts/seed-cms.mjs",
+    "market:sync": "node scripts/sync-market-data.mjs",
+    "audit": "node scripts/audit-backend.mjs",
+    "workflow:test": "node scripts/test-publishing-workflow.mjs",
+    "prod:start": "pm2 start ecosystem.config.js",
+    "prod:restart": "pm2 restart afritech-directus",
+    "prod:logs": "pm2 logs afritech-directus"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
